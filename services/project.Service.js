@@ -1,4 +1,4 @@
-import Project from "../models/Project";
+import Project from "../Midterms-Practice/models/Project";
 
 const createProject = async (projectData) => {
     const project = new Project(projectData);
