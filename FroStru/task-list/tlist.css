@@ -1,0 +1,35 @@
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.task-item {
+  background: #f9f9f9;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-buttons button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.task-buttons button:hover {
+  opacity: 0.8;
+}
+
+.task-buttons .delete {
+  background-color: #e74c3c;
+}
+
+.task-buttons button:not(.delete) {
+  background-color: #2ecc71;
+}
